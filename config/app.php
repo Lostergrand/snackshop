@@ -13,7 +13,9 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'Laravel'),
+    'name' => 'Snackalicious',
+    
+    //'name' => env('APP_NAME', 'Laravel'),
 
     /*
     |--------------------------------------------------------------------------
